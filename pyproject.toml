@@ -1,0 +1,4 @@
+[project]
+name = "pipim"
+version = "0.1.0"
+description = "pipim: compact net utility for mac oui (python)"
